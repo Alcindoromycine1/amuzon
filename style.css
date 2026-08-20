@@ -1,0 +1,297 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #151212;
+    color: #eeeeee;
+}
+
+/* Top Bar */
+
+.topbar {
+    background-color: #ece6de;
+    color: #000000;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 10px 20px;
+}
+
+.logo h1 {
+    margin: 0;
+    color: #0066ff;
+    font-size: 30px;
+}
+
+.search {
+    display: flex;
+    flex: 1;
+    max-width: 800px;
+}
+
+.search input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    font-size: 16px;
+}
+
+.search button {
+    background-color: #014296;
+    border: none;
+    padding: 0 20px;
+    cursor: pointer;
+}
+
+.account {
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+}
+
+.account strong {
+    font-size: 14px;
+}
+
+.cart {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+/* Navigation */
+
+.navbar {
+    background-color: #dcd0c1;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.navbar button {
+    background: transparent;
+    border: none;
+    padding: 8px 12px;
+}
+
+.navbar a {
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* Hero */
+
+.hero {
+    height: 350px;
+    background: linear-gradient(
+        to bottom,
+        #712900,
+        #000000
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-text h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.hero-text h2 {
+    font-size: 28px;
+}
+
+.shop-button {
+    background-color: #0066ff;
+    color: #ffffff;
+    border: none;
+    padding: 14px 35px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* Main */
+
+main {
+    max-width: 1400px;
+    margin: auto;
+    padding: 25px;
+}
+
+main h2 {
+    font-size: 28px;
+}
+
+
+/* Products */
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    background-color: #000000;
+    padding: 20px;
+    min-height: 400px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.fake-image {
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 100px;
+    background-color: #0a0a0a;
+}
+
+.product-card h3 {
+    font-size: 18px;
+}
+
+.rating {
+    color: #0066ff;
+}
+
+.price {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.product-card button {
+    background-color: #0027eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 25px;
+    cursor: pointer;
+}
+
+
+/* Categories */
+
+.categories {
+    margin-top: 40px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.category {
+    background-color: #000000;
+    padding: 25px;
+    min-height: 150px;
+}
+
+.category h3 {
+    font-size: 22px;
+}
+
+
+/* Links */
+
+.links {
+    background-color: #000000;
+    margin-top: 30px;
+    padding: 25px;
+}
+
+.links a {
+    color: #ff8e7a;
+}
+
+
+/* Sign In */
+
+.signin {
+    background-color: #000000;
+    text-align: center;
+    padding: 40px;
+    margin-top: 30px;
+}
+
+.signin button {
+    background-color: #0027eb;
+    color: #ffffff;
+    border: none;
+    padding: 12px 80px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #ece5dd;
+    color: #000000;
+    margin-top: 40px;
+    padding: 40px;
+    text-align: center;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 900px;
+    margin: auto;
+}
+
+footer p {
+    color: #222222;
+}
+
+
+/* Mobile */
+
+@media (max-width: 800px) {
+
+    .topbar {
+        flex-direction: column;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-links {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+}

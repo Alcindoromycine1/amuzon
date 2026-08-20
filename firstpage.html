@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amuzon - Everything Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Top Navigation -->
+    <header class="topbar">
+        <div class="logo">
+            <h1>Amuzon</h1>
+        </div>
+
+        <div class="search">
+            <input
+          type="text"
+          id="searchInput"
+          placeholder="Search Amuzon">
+
+        <button
+            type="button"
+            id="searchButton">
+            🔍
+        </button>
+        </div>
+
+        <div class="account">
+            <span>Hello, sign in</span>
+            <strong>Account & Lists</strong>
+        </div>
+
+        <a href="cart.html" class="cart">
+            🛒 Cart (<span id="cartCount">0</span>)
+        </a>
+
+    </header>
+
+    <!-- Category Navigation -->
+    <nav class="navbar">
+
+    <button>
+        <a href="products.html?category=gardening">Gardening</a>
+    </button>
+
+    <button>
+        <a href="products.html?category=clothes">Clothes</a>
+    </button>
+
+    <button>
+        <a href="products.html?category=furniture">Furniture</a>
+    </button>
+
+    <button>
+        <a href="products.html?category=electronics">Electronics</a>
+    </button>
+
+    <button>
+        <a href="products.html?category=beauty">Beauty</a>
+    </button>
+
+    <button>
+        <a href="products.html?category=sports">Sports</a>
+    </button>
+
+    <button>
+        <a href="products.html?category=bags">Bags</a>
+    </button>
+
+    <button>
+        <a href="products.html?category=deals">Today's Deals</a>
+    </button>
+
+</nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-text">
+            <h1>Welcome to Amuzon</h1>
+            <h2>Everything you need. Probably.</h2>
+            <p>Shop thousands of products at suspiciously good prices.</p>
+
+            <button class="shop-button">
+                Shop Now
+            </button>
+        </div>
+
+    </section>
+
+    <!-- Main Content -->
+    <main>
+
+        <h2>Today's Deals</h2>
+
+        <div class="products">
+
+            <!-- Product 1 -->
+            <div class="product-card">
+                <img src="360_F_284468940_1bg6BwgOfjCnE3W0wkMVMVqddJgtMynE.jpg"
+                     alt="Product">
+
+                <h3>Super Cool Product</h3>
+
+                <p class="rating">
+                    ⭐⭐⭐⭐⭐
+                </p>
+
+                <p class="price">
+                    $19.99
+                </p>
+
+                <p>FREE delivery tomorrow</p>
+
+                <button>Add to Cart</button>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+
+                <div class="fake-image">
+                    📱
+                </div>
+
+                <h3>Totally Real Smartphone</h3>
+
+                <p class="rating">
+                    ⭐⭐⭐⭐☆
+                </p>
+
+                <p class="price">
+                    $249.99
+                </p>
+
+                <p>FREE delivery</p>
+
+                <button>Add to Cart</button>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+
+                <div class="fake-image">
+                    👟
+                </div>
+
+                <h3>Ultra Fast Shoes</h3>
+
+                <p class="rating">
+                    ⭐⭐⭐⭐⭐
+                </p>
+
+                <p class="price">
+                    $34.99
+                </p>
+
+                <p>Limited time deal</p>
+
+                <button>Add to Cart</button>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+
+                <div class="fake-image">
+                    🎧
+                </div>
+
+                <h3>Wireless Headphones</h3>
+
+                <p class="rating">
+                    ⭐⭐⭐⭐☆
+                </p>
+
+                <p class="price">
+                    $29.99
+                </p>
+
+                <p>FREE delivery</p>
+
+                <button>Add to Cart</button>
+            </div>
+
+        </div>
+
+
+        <!-- Categories -->
+        <section class="categories">
+
+            <h2>Shop by Category</h2>
+
+            <div class="category-grid">
+
+                <div class="category">
+                    <h3>💻 Electronics</h3>
+                    <p>Phones, computers & more</p>
+                </div>
+
+                <div class="category">
+                    <h3>👕 Clothes</h3>
+                    <p>Fashion for everyone</p>
+                </div>
+
+                <div class="category">
+                    <h3>🏠 Furniture</h3>
+                    <p>Make your house fancy</p>
+                </div>
+
+                <div class="category">
+                    <h3>🌱 Gardening</h3>
+                    <p>Plants, tools & supplies</p>
+                </div>
+
+                <div class="category">
+                    <h3>💄 Beauty</h3>
+                    <p>Beauty & personal care</p>
+                </div>
+
+                <div class="category">
+                    <h3>⚽ Sports</h3>
+                    <p>Equipment & clothing</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Page Links -->
+        <section class="links">
+
+            <h2>More Amuzon</h2>
+
+            <a href="page2.html">
+                Go to Page 2
+            </a>
+
+            <br><br>
+
+            <button>
+                <a href="webpage2.html">
+                    Internal Link
+                </a>
+            </button>
+
+        </section>
+
+
+        <hr>
+
+        <!-- Sign In Section -->
+        <section class="signin">
+
+            <h2>Already a customer?</h2>
+
+            <p>Sign in to see your personalized recommendations.</p>
+
+            <button>
+                Sign in
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-links">
+
+            <div>
+                <h3>Get to Know Us</h3>
+                <p>About Amuzon</p>
+                <p>Careers</p>
+                <p>Press Releases</p>
+            </div>
+
+            <div>
+                <h3>Make Money With Us</h3>
+                <p>Sell on Amuzon</p>
+                <p>Become an Affiliate</p>
+                <p>Advertise Your Products</p>
+            </div>
+
+            <div>
+                <h3>Customer Service</h3>
+                <p>Your Account</p>
+                <p>Returns</p>
+                <p>Help</p>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <h2>Amuzon</h2>
+
+        <p>© 2026 Amuzon — We definitely aren't Amazon.</p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Amuzon Products</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         TOP NAVIGATION
+    ========================== -->
+
+    <header class="topbar">
+
+        <div class="logo">
+            <h1>Amuzon</h1>
+        </div>
+
+        <div class="search">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search Amuzon"
+            >
+
+            <button
+                type="button"
+                id="searchButton">
+                🔍
+            </button>
+
+        </div>
+
+        <div class="account">
+
+            <span>Hello, sign in</span>
+
+            <strong>
+                Account & Lists
+            </strong>
+
+        </div>
+
+        <a href="cart.html" class="cart">
+            🛒 Cart (<span id="cartCount">0</span>)
+        </a>
+
+
+    </header>
+
+
+    <!-- =========================
+         CATEGORY NAVIGATION
+    ========================== -->
+
+    <nav class="navbar">    
+        <button>
+            <a href="products.html?category=all">
+                🛍️ All
+            </a>
+        </button>
+
+        <button>
+            <a href="products.html?category=gardening">
+                Gardening
+            </a>
+        </button>
+
+        <button>
+            <a href="products.html?category=clothes">
+                Clothes
+            </a>
+        </button>
+
+        <button>
+            <a href="products.html?category=furniture">
+                Furniture
+            </a>
+        </button>
+
+        <button>
+            <a href="products.html?category=electronics">
+                Electronics
+            </a>
+        </button>
+
+        <button>
+            <a href="products.html?category=beauty">
+                Beauty
+            </a>
+        </button>
+
+        <button>
+            <a href="products.html?category=sports">
+                Sports
+            </a>
+        </button>
+
+        <button>
+            <a href="products.html?category=bags">
+                Bags
+            </a>
+        </button>
+
+        <button>
+            <a href="products.html?category=deals">
+                Today's Deals
+            </a>
+        </button>
+
+    </nav>
+
+
+    <!-- =========================
+         PRODUCTS
+    ========================== -->
+
+    <main>
+
+        <h1 id="categoryTitle">
+            Products
+        </h1>
+
+        <p id="categoryDescription">
+            Showing all products
+        </p>
+
+
+        <!-- SORT -->
+
+        <div class="filter">
+
+            <label for="sort">
+                Sort by:
+            </label>
+
+            <select id="sort">
+
+                <option value="featured">
+                    Featured
+                </option>
+
+                <option value="low">
+                    Price: Low to High
+                </option>
+
+                <option value="high">
+                    Price: High to Low
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!--
+            JAVASCRIPT WILL PUT
+            ALL PRODUCTS HERE
+        -->
+
+        <div
+            class="products"
+            id="productContainer">
+        </div>
+
+
+        <!-- NO RESULTS MESSAGE -->
+
+        <p
+            id="noResults"
+            style="display:none; text-align:center; font-size:20px;">
+
+            No products found 😭
+
+        </p>
+
+    </main>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="products.js"></script>
+
+</body>
+
+</html>
